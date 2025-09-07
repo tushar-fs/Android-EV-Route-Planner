@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ev_green">#FF4CAF50</color>
+    <color name="ev_blue">#FF2196F3</color>
+    <color name="ev_orange">#FFFF9800</color>
+</resources>
+
